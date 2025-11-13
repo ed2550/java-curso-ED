@@ -5,7 +5,23 @@ public class ConditionalsExercises {
     static void main() {
         // 1. Establece la edad de un usuario y muestra si puede votar (mayor o igual a 18).
 
+        int age = 25;
+
+        if (age >= 18) {
+            System.out.println("acto para votar");
+        } else {
+            System.out.println("no acto para votar");
+        }
         // 2. Declara dos números y muestra cuál es mayor, o si son iguales.
+
+        int a = 7;
+        int b = 5;
+        if (a > b) {
+            System.out.println("a numero mayor");
+        } else {
+            System.out.println("a numero menor");
+        }
+
 
         // 3. Dado un número, verifica si es positivo, negativo o cero.
 

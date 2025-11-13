@@ -6,13 +6,26 @@ public class VariablesAndConstantsExercises {
 
         // 1. Declara una variable de tipo String y asígnale tu nombre.
 
+        String name = "Eduardo";
+        System.out.println(name);
+
         // 2. Crea una variable de tipo int y asígnale tu edad.
+
+        int age = 25;
+        System.out.println(age);
 
         // 3. Crea una variable double con tu altura en metros.
 
+        double height = 1.75;
+        System.out.println(height);
+
         // 4. Declara una variable de tipo boolean que indique si te gusta programar.
 
+        boolean programming = true;
+        System.out.println(programming);
+
         // 5. Declara una constante con tu email.
+
 
         // 6. Crea una variable de tipo char y guárdale tu inicial.
 

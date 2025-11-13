@@ -7,19 +7,18 @@ public class HelloWorldExercises {
         System.out.println("Hello World");
 
         // 1. Imprime un mensaje que diga tu nombre en lugar de "¡Hola Mu
-        System.out.println( "Hola Eduardo");
+        System.out.println("Hola Eduardo");
         // 2. Imprime dos líneas: "Hola" y luego "Mundo" con un solo println.
-        System.out.println( "Hola");
-        System.out.println( "mundo");
+        System.out.println("Hola");
+        System.out.println("mundo");
         // 3. Añade un comentario sobre lo que hace cada línea del programa.
 
         // 4. Crea un comentario en varias líneas.
 
         // 5. Imprime tu edad, tu color favorito y tu ciudad.
-        System.out.println( "25 años");
-        System.out.println( "el rojo");
+        System.out.println("25 años");
+        System.out.println("el rojo");
         // 6. Explora los diferentes System.XXX.println(); más allá de "out".
-system.
         // 7. Utiliza varios println para imprimir una frase.
 
         // 8. Imprime un diseño ASCII (por ejemplo, una cara feliz usando símbolos).
