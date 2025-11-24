@@ -39,6 +39,7 @@ public class SetsExercises {
         System.out.println(etiquetas);
         System.out.println(etiquetas.size());
 
+
 // 3) Crea un Set<Integer> llamado "numerosLoteria" e intenta añadir 6 números,
 //    incluyendo al menos un número repetido. Muestra el tamaño del set y un mensaje
 //    que indique si la combinación es válida (tamaño 6) o no (menos de 6).

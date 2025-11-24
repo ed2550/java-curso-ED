@@ -14,14 +14,14 @@ public class hasmapsexercises {
 //    Muestra por pantalla la edad de "Luis" y el número total de personas
 //    almacenadas usando size().
 
-        HashMap<Integer, String> edades = new HashMap<>();
+        HashMap<String, Integer> edades = new HashMap<>();
 
-        edades.put(1, "Ana 20 años");
-        edades.put(2, "luis 25 años");
-        edades.put(3, "marta 30 años");
-        edades.put(4, "eduardo 26 años");
+        edades.put("Ana", 30);
+        edades.put("luis", 25);
+        edades.put("marta", 26);
+        edades.put("eduardo", 33);
 
-        System.out.println(edades.get(1));
+        System.out.println(edades.get("luis") + " años ");
         System.out.println(edades.size());
 
 
@@ -30,9 +30,25 @@ public class hasmapsexercises {
 //    luego actualiza el teléfono de ese contacto usando put y muestra el
 //    valor anterior y el nuevo.
 
+        HashMap<String, String> telefonos = new HashMap<>();
+
+        telefonos.put("ana", "634744029");
+        telefonos.put("juan", "310506304");
+        telefonos.put("pedro", "255012600");
+
+        System.out.println(telefonos.get("juan"));
+
+
 // 3) Crea un HashMap<String, Double> llamado "precios" con el precio de
 //    tres productos. Calcula el precio total de la compra sumando los
 //    tres valores usando get y muéstralo por pantalla.
+
+        HashMap<String, Double> Precios = new HashMap<>();
+
+        Precios.put("patatas", 9.5);
+        Precios.put("manzana", 8.5);
+        Precios.put("fresas", 5.0);
+
 
 // 4) Crea un HashMap<Integer, String> llamado "salas" que asocie el número
 //    de una sala con su nombre (por ejemplo 1 -> "Reuniones", 2 -> "Conferencias").

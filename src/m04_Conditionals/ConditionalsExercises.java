@@ -5,10 +5,11 @@ public class ConditionalsExercises {
     static void main() {
         // 1. Establece la edad de un usuario y muestra si puede votar (mayor o igual a 18).
 
-//       int age = 25;
 //
-//        if (age >= 18) {
-//            System.out.println("acto para votar");
+//            int age = 25;
+//
+//            if (age >= 18) {
+//                System.out.println("acto para votar");
 //        } else {
 //            System.out.println("no acto para votar");
 //        }
